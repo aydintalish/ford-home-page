@@ -1,0 +1,889 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Open Sans',sans-serif;
+    overflow-x:hidden;
+}
+
+/* ---------- NAVBAR ---------- */
+
+.ford-navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:55px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 60px;
+    background:transparent;
+    color:#fff;
+    z-index:1000;
+    transition:0.4s;
+}
+
+.ford-navbar:hover{
+    background:#fff;
+    color:#0d1b4c;
+}
+
+.navleft{
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+.navright{
+    display:flex;
+    align-items:center;
+    gap: 22px;
+}
+
+.navhome img{
+    height:45px;
+    cursor:pointer;
+    margin-left:30px;
+    margin-right:24px;
+}
+
+.navbutn{
+    height:55px;
+    display:flex;
+    align-items:center;
+    gap:5px;
+    color:inherit;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    border-bottom:2px solid transparent;
+    transition:.3s;
+}
+
+.navicon{
+    height:55px;
+    display:flex;
+    align-items:center;
+    gap:5px;
+    color:inherit;
+    font-size:13px;
+    font-weight:400;
+    cursor:pointer;
+    border-bottom:2px solid transparent;
+    transition:.3s;
+}
+
+.navbutn:hover,
+.navicon:hover{
+    border-bottom:2px solid #0d1b4c;
+}
+
+.material-symbols-outlined{
+    font-size:12px;
+}
+
+/* ---------- SLIDER ---------- */
+
+.slider{
+    width:100%;
+    height:100vh;
+    overflow:hidden;
+}
+
+.slides{
+    display:flex;
+    width:200%;
+    height:100%;
+    animation:slide 8s infinite ease-in-out;
+}
+
+.slides img{
+    width:50%;
+    height:100%;
+    object-fit:cover;
+    flex-shrink:0;
+    padding-bottom:35px;
+}
+
+.headings {
+    padding-top:20px;
+    padding-left:90px;
+    padding-right:90px;
+    padding-bottom:60px;
+    font-size:18px;
+    font-weight:400;
+}
+
+.headings h1{
+    font-weight:700;
+    line-height: 1.2;
+}
+
+.headings hh{
+    font-size:50px;
+    font-weight:600;
+    line-height:1.1;
+}
+
+t{
+    line-height:2.5;
+    font-size:18px;
+    font-weight:600;
+    color:#666;
+}
+
+.text-cards{
+    font-size:14px;
+    font-weight:500;
+    padding-top:10px;
+}
+
+@keyframes slide{
+
+    0%,45%{
+        transform:translateX(0);
+    }
+
+    50%,95%{
+        transform:translateX(-50%);
+    }
+
+    100%{
+        transform:translateX(0);
+    }
+
+}
+
+.vehicle-card{
+    background:#fafafa;
+    border-radius:10px;
+    padding:20px;
+    /* box-shadow:0 5px 18px rgba(0,0,0,.12); */
+    height:100%;
+}
+
+.vehicle-title{
+    font-size:22px;
+    font-weight:700;
+    color:#333;
+    margin-bottom:40px;
+}
+
+.vehicle-image{
+    /* padding:10px; */
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.vehicle-image img{
+    width:100%;
+    max-height:100%;
+    object-fit:contain;
+}
+
+.offer-label{
+    font-size:13px;
+    color:#666;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.offer-main{
+    font-size:22px;
+    font-weight:700;
+    line-height:1.1;
+    color:#111;
+    margin-bottom:2px;
+}
+
+.small-text{
+    font-size:15px;
+    font-weight:700;
+}
+
+.maintenance{
+    font-size:16px;
+    font-weight:700;
+    color:#222;
+    margin:0 0 40px;
+    line-height:1.1;
+}
+
+.button-group{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    margin-bottom:35px;
+    flex-wrap:wrap;
+}
+
+.button-group .btn-primary{
+    border-radius:40px;
+    font-weight:600;
+}
+
+.button-group .btn-link{
+    text-decoration:none;
+    font-size:16px;
+    font-weight:700;
+    padding:0;
+}
+
+.bottom-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-size:13px;
+    font-weight:600;
+    color:#666;
+}
+
+.bottom-row a{
+    color:#666;
+    text-decoration:underline;
+}
+
+.bottom-row a:hover{
+    color:#0056b3;
+}
+
+sup{
+    font-size:10%;
+    vertical-align:super;
+}
+
+.blank-space{
+    height:250px;
+    width:100%;
+}
+
+.ford-card{
+    position:relative;
+    border-radius:10px;
+    overflow:hidden;
+    height:575px;
+    width:427px;
+}
+
+.card-bg{
+    width:100%;
+    height: 100%;
+    object-fit:cover;
+}
+
+.ford-card::after{
+    content:"";
+    position:absolute;
+    left:0;
+    right:0;
+    bottom:0;
+    height:60%;
+    background:linear-gradient(to top,
+        rgba(0, 0, 0, 0.938),
+        rgba(0, 0, 0, 0.685),
+        transparent);
+}
+
+.card-content{
+    position:absolute;
+    left:30px;
+    right:60px;
+    bottom:35px;
+    z-index:4;
+    color:#fff;
+}
+
+.card-content h5{
+    font-size:18px;
+    font-weight:600;
+    margin-bottom:12px;
+}
+
+.card-content h2{
+    font-size:24px;
+    font-weight:700;
+    line-height:1.15;
+    margin-bottom:28px;
+}
+
+.ford-btn{
+    display:inline-block;
+    padding:8px 15px;
+    border:1px solid #fff;
+    border-radius:50px;
+    color:#fff;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:700;
+}
+
+.details{
+    display:block;
+    margin-top:20px;
+    color:#fff;
+    font-size:14px;
+    font-weight:600;
+}
+
+.promo-section{
+    height:680px;
+    background:#0057b8;
+    padding:55px 0;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+    position:relative;
+    margin-bottom:25px;
+}
+
+.promo-card{
+    width:88%;
+    height:560px;
+    margin-left:120px;
+    border-radius:10px;
+    overflow:hidden;
+    position:relative;
+    flex-shrink:0;
+}
+
+.promo-image{
+    width:100%;
+    height:100%;
+    /* object-fit:cover; */
+}
+
+.counter{
+    position:absolute;
+    top:20px;
+    left:18px;
+    background:rgba(0,0,0,.45);
+    color:white;
+    padding:0 15px;
+    border-radius:30px;
+    font-size:16px;
+    font-weight:600;
+}
+
+/* Small part of next card */
+
+.next-card{
+    width:100%;
+    height:560px;
+    margin-left:15px;
+    border-radius:10px;
+    background:url("./assets/images/FRDNPERT0012_Ford_F1_2034.avif") center/cover;
+    flex-shrink:0;
+}
+
+/* Arrow */
+
+.next-arrow{
+    position:absolute;
+    right:40px;
+    top:50%;
+    transform:translateY(-50%);
+    width: 40px;
+    height:40px;
+    background:rgba(0,0,0,.5);
+    color:white;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    cursor:pointer;
+}
+
+.video-cards{
+    display:flex;
+    justify-content:center;
+    gap:18px;
+    padding:20px;
+    height:620px;
+}
+
+
+.smallpromo-section{
+    height:450px;
+    background:#fff;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+    position:relative;
+    margin-bottom:60px;
+    margin-left:72px;
+    margin-top:80px;
+}
+
+.smallpromo-card{
+    width:650px;
+    height:420px;
+    margin-left:15px;
+    border-radius:10px;
+    overflow:hidden;
+    position:relative;
+    flex-shrink:0;
+}
+
+.nextsmall-card{
+    width:45%;
+    height:420px;
+    margin-left:15px;
+    border-radius:10px;
+    background:url("./assets/images/fordlineup.avif") center/cover;
+    flex-shrink:0;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+        to top,
+        rgb(0, 0, 0),
+        rgba(0,0,0,.2),
+        transparent
+    );
+}
+
+.bigvid-section{
+    width:70%;
+    margin:10px 87px;
+    justify-content:left;
+    display:flex;
+    grid-template-columns:repeat(3,1fr);
+    /* column-gap:20px; */
+}
+
+.bigvid{
+    padding-top:28px;
+    position:relative;
+}
+
+.bigvid h3{
+    font-size:20px;
+    font-weight:700;
+    color:#5a5a5a;
+    border-bottom:2px solid #cfcfcf;
+    margin-bottom:28px;
+}
+
+.bigvid p{
+    font-size:18px;
+    line-height:1.4;
+    color:#555;
+}
+
+.bigvid.active h3{
+    color:#0057b8;
+    border-color:#0057b8;
+}
+
+.bigvid.active p{
+    color:#000;
+}
+
+.bigvidimage img{
+    width:97%;
+    height:570px;
+    padding-left:87px;
+    margin-bottom:50px;
+}
+
+.blue-btn{
+    display:inline-block;
+    padding:8px 15px;
+    border:1px solid #0057b8;
+    border-radius:50px;
+    color:#0057b8;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:700;
+    margin-left:87px;
+    margin-bottom:30px;
+}
+
+.ing{
+    overflow:hidden;
+    width:90%;
+    height:270px;
+    border-radius:10px;
+    margin-left:87px;
+    padding-right:50px;
+    margin-right:50px;
+
+}
+
+.owner-section{
+    padding:90px 0;
+}
+
+.owner-title{
+    font-size:42px;
+    font-weight:600;
+    margin-bottom:60px;
+}
+
+.owner-list{
+    border-left:2px solid #d8d8d8;
+    margin-left:20px;
+}
+
+.owner-item{
+    padding-left:20px;
+    padding-bottom:20px;
+    position:relative;
+}
+
+.owner-item.active::before{
+    content:"";
+    position:absolute;
+    left:-2px;
+    top:0;
+    width:3px;
+    height:100%;
+    background:#0066d6;
+}
+
+.owner-item h4{
+    font-size:18px;
+    font-weight:700;
+    margin-bottom:8px;
+}
+
+.owner-item p{
+    font-size:18px;
+    line-height:1.3;
+    color:#444;
+}
+
+.owner-btn{
+    margin-top:30px;
+    border:2px solid #0066d6;
+    color:#0066d6;
+    border-radius:40px;
+    padding:14px 35px;
+    font-weight:600;
+}
+
+.owner-btn:hover{
+    background:#0066d6;
+    color:#fff;
+}
+
+.owner-image{
+    width:100%;
+    /* border-radius:5px; */
+}
+
+.service-card{
+    background:#f3f3f3;
+    border-radius:18px;
+    padding:30px 28px;
+    height:250px;
+    display:flex;
+    flex-direction:column;
+    transition:.3s;
+    cursor:pointer;
+}
+
+.service-card:hover{
+    background:#ececec;
+}
+
+.service-icon{
+    font-size:20px;
+    color:#111;
+    margin-bottom:45px;
+}
+
+.service-card h2{
+    font-size:26px;
+    font-weight:700;
+    color:#222;
+    margin-bottom:12px;
+}
+
+.service-card p{
+    font-size:20px;
+    color:#555;
+}
+
+.arrow{
+    margin-top:auto;
+    text-align:right;
+}
+
+.arrow .material-symbols-outlined{
+    font-size:34px;
+    color:#111;
+}
+
+.parts-section{
+    padding:30px 0;
+}
+
+.parts-banner{
+    background-image:url("./assets/images/Ford_3D_Digital_Bkgd_Blue1_Desktop.avif");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    border-radius:16px;
+    padding:60px;
+    overflow:hidden;
+}
+
+.parts-image{
+
+    width:100%;
+    max-width:360px;
+
+    display:block;
+}
+
+.parts-small{
+
+    color:white;
+
+    font-size:16px;
+    font-weight:600;
+
+    margin-bottom:1px;
+
+    position:relative;
+    z-index:2;
+}
+
+.parts-title{
+
+    color:white;
+
+    font-size:50px;
+    font-weight:600;
+
+    line-height:1;
+
+    margin-bottom:20px;
+
+    position:relative;
+    z-index:2;
+}
+
+.parts-text{
+
+    color:white;
+
+    font-size:18px;
+
+    margin-bottom:30px;
+
+    position:relative;
+    z-index:2;
+}
+
+.parts-buttons{
+
+    display:flex;
+    gap:20px;
+
+    position:relative;
+    z-index:2;
+}
+
+.parts-btn{
+
+    background:white;
+
+    color:#111;
+
+    padding:6px 16px;
+
+    border-radius:40px;
+
+    text-decoration:none;
+
+    font-weight:700;
+
+    transition:.3s;
+}
+
+.parts-btn:hover{
+
+    background:#e6e6e6;
+    color:#111;
+}
+
+@media(max-width:991px){
+
+.parts-banner{
+    text-align:center;
+    padding:40px 30px;
+}
+
+.parts-image{
+    margin:auto;
+    margin-bottom:40px;
+}
+
+.parts-title{
+    font-size:42px;
+}
+
+.parts-text{
+    font-size:22px;
+}
+
+.parts-buttons{
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+}
+
+.racevid{
+    width:87%;
+    height:550px;
+    margin-bottom:60px;
+    margin-left:87px;
+    border-radius:10px;
+    object-fit:contain;
+    overflow:hidden;
+}
+
+.racevid img{
+    width:100%;
+    height:100%;
+}
+
+.spotlight{
+    background:#000;
+    color:#fff;
+    padding:90px 0;
+    margin-bottom:80px;
+}
+
+.small-title{
+    color:#cfcfcf;
+    font-size:15px;
+    font-weight:600;
+    margin-bottom:8px;
+}
+
+.spotlight h1{
+    font-size:58px;
+    margin-bottom:45px;
+}
+
+.mosaic{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    grid-template-rows:260px 180px;
+
+    gap:10px;
+}
+
+.item{
+    overflow:hidden;
+    border-radius:6px;
+}
+
+.item img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* Left image */
+
+.item1{
+    height:570px;
+    grid-row:1 / 3;
+}
+
+/* Top Right */
+
+.item2{
+    height:260px;
+    grid-column:2;
+}
+
+/* Bottom */
+
+.item3{
+
+    grid-column:2;
+    height:300px;
+    width:49%;
+}
+
+.item4{
+
+    grid-column:2;
+
+    width:49%;
+    height:300px;
+
+    justify-self:end;
+
+    margin-top:-190px;
+}
+
+.footer-section{
+    background:#f5f5f5;
+    border-top:1px solid #ddd;
+    margin-top:80px;
+}
+
+.disclosure{
+    background:#f5f5f5;
+    border-bottom:1px solid #ddd;
+    padding:20px 0;
+}
+
+.footer-links h6{
+    font-weight:700;
+    margin-bottom:18px;
+    color:#111;
+}
+
+.footer-links a{
+    display:block;
+    color:#666;
+    text-decoration:none;
+    margin-bottom:8px;
+    font-size:14px;
+    transition:.3s;
+}
+
+.footer-links a:hover{
+    color:#0057d9;
+}
+
+.social-icons{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    font-size:18px;
+}
+
+.social-icons i{
+    cursor:pointer;
+    transition:.3s;
+}
+
+.social-icons i:hover{
+    color:#0057d9;
+}
+
+.footer-section hr{
+    border-color:#ddd;
+}
